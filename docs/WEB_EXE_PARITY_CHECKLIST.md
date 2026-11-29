@@ -10,7 +10,7 @@
   - Isolated clock interval in `<HeaderClock>` subcomponent to stop 1-second root-level re-render churn.
   - Hoisted `Panel`, `Rows`, and `FormInput` outside `App()` to provide stable component identities, preventing DOM recreation and focus loss across all inputs and select dropdowns.
 - **Backend API & Write Lifecycle Verified Live on Cloudflare**:
-  - Authentication: Exact-case `Admin` / `Shiva@01` sign-in, token issuance, `/auth/me`, and `/auth/status`.
+  - Authentication: exact-case `Admin` / `admin` account sign-in; never publish account passwords, token issuance, `/auth/me`, and `/auth/status`.
   - Employees: Creation (`POST /employees`), updates (`PUT /employees/:id`), status toggle (`PATCH /employees/:id/status`), reordering (`PUT /employee-directory/reorder`), sections (`/employee-groups`), and deletion (`DELETE /employees/:id/permanent`).
   - Tasks & Tracker: Task creation, update, bulk-edit, and deletion with progress/target validation.
   - Attendance: Daily roster, summary period totals, draft saving (`POST /attendance/mark`), and bulk editing (`POST /attendance/bulk-edit`).
